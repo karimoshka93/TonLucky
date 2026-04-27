@@ -1,0 +1,6 @@
+{
+  "name": "Lucky TON Pixel Lottery",
+  "description": "A high-stakes TON blockchain lottery with retro pixel art, rooms for every budget, and instant winners.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["ton-wallet-integration", "supabase-backend", "real-time-updates"]
+}

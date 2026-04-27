@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  
+  --color-ton-blue: #0088CC;
+  --color-sophia-bg: #0A0A0B;
+  --color-sophia-card: #18181B;
+  --color-sophia-muted: #27272A;
+  --color-sophia-border: #3F3F46;
+}
+
+@layer base {
+  body {
+    @apply bg-sophia-bg text-zinc-100 font-sans antialiased;
+  }
+}
+
+@layer components {
+  .sophia-card {
+    @apply bg-sophia-card border border-zinc-800 rounded-2xl p-5 relative transition-all;
+  }
+  
+  .sophia-btn-primary {
+    @apply bg-ton-blue hover:brightness-110 text-white font-bold uppercase text-xs rounded-xl transition-all shadow-[0_4px_0_rgb(0,100,160)] active:translate-y-1 active:shadow-none py-3 px-6;
+  }
+
+  .sophia-btn-secondary {
+    @apply bg-sophia-muted hover:bg-zinc-700 text-zinc-300 font-bold uppercase text-[10px] rounded-lg transition-all py-2 px-4 border border-zinc-700;
+  }
+
+  .toon-logo-icon {
+    @apply w-4 h-4 inline-block bg-ton-blue;
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0A0B;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272A;
+  border-radius: 10px;
+}
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  
+  --color-ton-blue: #0088CC;
+  --color-sophia-bg: #0A0A0B;
+  --color-sophia-card: #18181B;
+  --color-sophia-muted: #27272A;
+  --color-sophia-border: #3F3F46;
+}
+
+@layer base {
+  body {
+    @apply bg-sophia-bg text-zinc-100 font-sans antialiased;
+  }
+}
+
+@layer components {
+  .sophia-card {
+    @apply bg-sophia-card border border-zinc-800 rounded-2xl p-5 relative transition-all;
+  }
+  
+  .sophia-btn-primary {
+    @apply bg-ton-blue hover:brightness-110 text-white font-bold uppercase text-xs rounded-xl transition-all shadow-[0_4px_0_rgb(0,100,160)] active:translate-y-1 active:shadow-none py-3 px-6;
+  }
+
+  .sophia-btn-secondary {
+    @apply bg-sophia-muted hover:bg-zinc-700 text-zinc-300 font-bold uppercase text-[10px] rounded-lg transition-all py-2 px-4 border border-zinc-700;
+  }
+
+  .toon-logo-icon {
+    @apply w-4 h-4 inline-block bg-ton-blue;
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0A0B;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272A;
+  border-radius: 10px;
+}
